@@ -1,0 +1,53 @@
+{
+    "285163682034483200": {
+        "balance": 5668,
+        "transactions": [
+            {
+                "id": "L9BSN70A",
+                "type": "transfer_sent",
+                "amount": -69,
+                "timestamp": "2025-05-17T03:23:41.025988+00:00",
+                "guild_name": "Arseyol AI",
+                "reason": "🖕",
+                "other_party_id": 291458111364005900,
+                "other_party_name": "King Specter"
+            },
+            {
+                "id": "253HR24Y",
+                "type": "daily_claim",
+                "amount": 5649,
+                "timestamp": "2025-05-17T03:22:14.356360+00:00",
+                "guild_name": "Arseyol AI",
+                "reason": null
+            }
+        ]
+    },
+    "291458111364005900": {
+        "balance": 69,
+        "transactions": [
+            {
+                "id": "Z6J3R2O5",
+                "type": "transfer_received",
+                "amount": 69,
+                "timestamp": "2025-05-17T03:23:41.026465+00:00",
+                "guild_name": "Arseyol AI",
+                "reason": "🖕",
+                "other_party_id": 285163682034483200,
+                "other_party_name": "Arseyol"
+            }
+        ]
+    },
+    "1188561532750143519": {
+        "balance": 5623,
+        "transactions": [
+            {
+                "id": "IUI2IWPG",
+                "type": "daily_claim",
+                "amount": 5623,
+                "timestamp": "2025-05-17T15:09:18.908946+00:00",
+                "guild_name": "Arseyol AI",
+                "reason": "N/A"
+            }
+        ]
+    }
+}
